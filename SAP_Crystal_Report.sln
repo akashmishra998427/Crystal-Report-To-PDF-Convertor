@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.36324.19
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SAP_Crystal_Report", "SAP_Crystal_Report\SAP_Crystal_Report.csproj", "{B64AB5FA-B118-471F-8695-A5A4DB0A3E93}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B64AB5FA-B118-471F-8695-A5A4DB0A3E93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B64AB5FA-B118-471F-8695-A5A4DB0A3E93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B64AB5FA-B118-471F-8695-A5A4DB0A3E93}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{B64AB5FA-B118-471F-8695-A5A4DB0A3E93}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B579E8E4-A098-4E7E-B1AE-B557FB3E9074}
+	EndGlobalSection
+EndGlobal

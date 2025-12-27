@@ -1,0 +1,3516 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SRNO" type="xs:long" minOccurs="0" />
+                <xs:element name="TYPE" type="xs:string" minOccurs="0" />
+                <xs:element name="DATE" type="xs:string" minOccurs="0" />
+                <xs:element name="NO" type="xs:int" minOccurs="0" />
+                <xs:element name="TC" type="xs:string" minOccurs="0" />
+                <xs:element name="DESCRIPTION" type="xs:string" minOccurs="0" />
+                <xs:element name="PARTICULARS" type="xs:string" minOccurs="0" />
+                <xs:element name="INVOICENO." type="xs:int" minOccurs="0" />
+                <xs:element name="INVOICEDATE" type="xs:string" minOccurs="0" />
+                <xs:element name="CHEQUE_x0020_NO" type="xs:int" minOccurs="0" />
+                <xs:element name="CHEQUE_x0020_DATE" type="xs:string" minOccurs="0" />
+                <xs:element name="DEBIT_x0020_AMOUNT_x0020_RS.P." type="xs:decimal" minOccurs="0" />
+                <xs:element name="CREDIT_x0020_AMOUNT_x0020_RS.P." type="xs:decimal" minOccurs="0" />
+                <xs:element name="RUNNINGTOTAL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Opening_x0020_Bal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="FromDate" type="xs:string" minOccurs="0" />
+                <xs:element name="ToDate" type="xs:string" minOccurs="0" />
+                <xs:element name="CompnyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Street" type="xs:string" minOccurs="0" />
+                <xs:element name="Block" type="xs:string" minOccurs="0" />
+                <xs:element name="Building" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="CardName" type="xs:string" minOccurs="0" />
+                <xs:element name="VStreet" type="xs:string" minOccurs="0" />
+                <xs:element name="VBlock" type="xs:string" minOccurs="0" />
+                <xs:element name="VBuilding" type="xs:string" minOccurs="0" />
+                <xs:element name="VCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VE_Mail" type="xs:string" minOccurs="0" />
+                <xs:element name="VCellular" type="xs:string" minOccurs="0" />
+                <xs:element name="VGSTRegnNo" type="xs:string" minOccurs="0" />
+                <xs:element name="FirstName" type="xs:string" minOccurs="0" />
+                <xs:element name="LastName" type="xs:string" minOccurs="0" />
+                <xs:element name="Cellolar" type="xs:string" minOccurs="0" />
+                <xs:element name="E_MailL" type="xs:string" minOccurs="0" />
+                <xs:element name="PANNO" type="xs:string" minOccurs="0" />
+                <xs:element name="TANNO" type="xs:string" minOccurs="0" />
+                <xs:element name="TINNO" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="DESCRIPTION" type="xs:string" minOccurs="0" />
+                <xs:element name="SUMMARYDEBIT" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SUMMARYCREDIT" type="xs:decimal" minOccurs="0" />
+                <xs:element name="FromDate" type="xs:string" minOccurs="0" />
+                <xs:element name="ToDate" type="xs:string" minOccurs="0" />
+                <xs:element name="CompnyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Street" type="xs:string" minOccurs="0" />
+                <xs:element name="Block" type="xs:string" minOccurs="0" />
+                <xs:element name="Building" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="CardName" type="xs:string" minOccurs="0" />
+                <xs:element name="VStreet" type="xs:string" minOccurs="0" />
+                <xs:element name="VBlock" type="xs:string" minOccurs="0" />
+                <xs:element name="VBuilding" type="xs:string" minOccurs="0" />
+                <xs:element name="VCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VE_Mail" type="xs:string" minOccurs="0" />
+                <xs:element name="VCellular" type="xs:string" minOccurs="0" />
+                <xs:element name="VGSTRegnNo" type="xs:string" minOccurs="0" />
+                <xs:element name="FirstName" type="xs:string" minOccurs="0" />
+                <xs:element name="LastName" type="xs:string" minOccurs="0" />
+                <xs:element name="Cellolar" type="xs:string" minOccurs="0" />
+                <xs:element name="E_MailL" type="xs:string" minOccurs="0" />
+                <xs:element name="PANNO" type="xs:string" minOccurs="0" />
+                <xs:element name="TANNO" type="xs:string" minOccurs="0" />
+                <xs:element name="TINNO" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table>
+    <SRNO>99</SRNO>
+    <TYPE>AKASH</TYPE>
+    <DATE>06/01/2025</DATE>
+    <NO>161555</NO>
+    <DESCRIPTION>AKASH</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>51294.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-55775</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>48</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>14/01/2025</DATE>
+    <NO>46165</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1053.020000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-56828.02</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>49</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>14/01/2025</DATE>
+    <NO>46165</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>8775.200000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-65603.22</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>50</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>14/01/2025</DATE>
+    <NO>46165</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.220000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-65603</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>93</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>14/01/2025</DATE>
+    <NO>145695</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>610.640000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-66213.64</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>94</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>14/01/2025</DATE>
+    <NO>145695</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>5088.650000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-71302.29</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>95</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>14/01/2025</DATE>
+    <NO>145695</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.290000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-71302</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>38</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>20/01/2025</DATE>
+    <NO>10770</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>549.790000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-71851.79</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>39</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>20/01/2025</DATE>
+    <NO>10770</NO>
+    <DESCRIPTION>SAMPLING EXPENSES</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>4581.600000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-76433.39</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>40</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>20/01/2025</DATE>
+    <NO>10770</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.390000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-76433</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>41</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>20/01/2025</DATE>
+    <NO>23732</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>89.250000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-76522.25</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>42</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>20/01/2025</DATE>
+    <NO>23732</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>743.750000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-77266</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>84</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>20/01/2025</DATE>
+    <NO>140842</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>227.090000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-77493.09</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>85</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>20/01/2025</DATE>
+    <NO>140842</NO>
+    <DESCRIPTION>SAMPLING EXPENSES</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1892.400000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-79385.49</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>86</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>20/01/2025</DATE>
+    <NO>140842</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.490000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-79385</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>51</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>24/01/2025</DATE>
+    <NO>53299</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1723.080000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-81108.08</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>52</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>24/01/2025</DATE>
+    <NO>53299</NO>
+    <DESCRIPTION>SAMPLING EXPENSES</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>14359.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-95467.08</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>53</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>24/01/2025</DATE>
+    <NO>53299</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.080000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-95467</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>69</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>27/01/2025</DATE>
+    <NO>119313</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>866.210000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-96333.21</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>70</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>27/01/2025</DATE>
+    <NO>119313</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.390000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-96333.6</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>71</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>27/01/2025</DATE>
+    <NO>119313</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>7218.400000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-103552</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>96</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>27/01/2025</DATE>
+    <NO>149253</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>45.780000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-103597.78</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>97</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>27/01/2025</DATE>
+    <NO>149253</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>381.500000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-103979.28</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>98</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>27/01/2025</DATE>
+    <NO>149253</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.280000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-103979</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>78</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>29/01/2025</DATE>
+    <NO>131574</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>167.620000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-104146.62</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>79</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>29/01/2025</DATE>
+    <NO>131574</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1396.850000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-105543.47</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>80</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>29/01/2025</DATE>
+    <NO>131574</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.470000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-105543</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>63</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>31/01/2025</DATE>
+    <NO>90895</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>581.410000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-106124.41</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>64</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>31/01/2025</DATE>
+    <NO>90895</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>4845.050000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-110969.46</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>65</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>31/01/2025</DATE>
+    <NO>90895</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.460000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-110969</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>72</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>31/01/2025</DATE>
+    <NO>127593</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.120000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-110969.12</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>73</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>31/01/2025</DATE>
+    <NO>127593</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>278.880000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-111248</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>74</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>31/01/2025</DATE>
+    <NO>127593</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>2324.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-113572</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>46</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>04/02/2025</DATE>
+    <NO>30572</NO>
+    <DESCRIPTION>HDFC BANK LIMITED (A/C 57500000828311)</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>55775.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-57797</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>60</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>10/02/2025</DATE>
+    <NO>76543</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>7485.020000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-65282.02</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>61</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>10/02/2025</DATE>
+    <NO>76543</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>62375.150000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-127657.17</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>62</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>10/02/2025</DATE>
+    <NO>76543</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.170000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-127657</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>75</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>11/02/2025</DATE>
+    <NO>128564</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1286.290000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-128943.29</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>76</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>11/02/2025</DATE>
+    <NO>128564</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>10719.100000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-139662.39</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>77</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>11/02/2025</DATE>
+    <NO>128564</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.390000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-139662</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>81</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>11/02/2025</DATE>
+    <NO>138522</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.480000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-139662.48</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>82</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>11/02/2025</DATE>
+    <NO>138522</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>354.380000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-140016.86</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>83</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>11/02/2025</DATE>
+    <NO>138522</NO>
+    <DESCRIPTION>SAMPLING EXPENSES</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>2953.140000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-142970</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>90</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>11/02/2025</DATE>
+    <NO>143167</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1077.470000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-144047.47</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>91</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>11/02/2025</DATE>
+    <NO>143167</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>8978.900000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-153026.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>92</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>11/02/2025</DATE>
+    <NO>143167</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.370000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-153026</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>57</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>17/02/2025</DATE>
+    <NO>68075</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>16.300000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-153042.3</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>58</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>17/02/2025</DATE>
+    <NO>68075</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>135.800000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-153178.1</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>59</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>17/02/2025</DATE>
+    <NO>68075</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.100000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-153178</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>87</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>20/02/2025</DATE>
+    <NO>142164</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>2303.360000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-155481.36</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>88</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>20/02/2025</DATE>
+    <NO>142164</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>19194.700000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-174676.06</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>89</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>20/02/2025</DATE>
+    <NO>142164</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.060000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-174676</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>43</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>28/02/2025</DATE>
+    <NO>24273</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>201.540000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-174877.54</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>44</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>28/02/2025</DATE>
+    <NO>24273</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1679.500000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-176557.04</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>45</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>28/02/2025</DATE>
+    <NO>24273</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.040000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-176557</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>54</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>28/02/2025</DATE>
+    <NO>54233</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.350000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-176557.35</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>55</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>28/02/2025</DATE>
+    <NO>54233</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>89.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-176646.35</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>56</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>28/02/2025</DATE>
+    <NO>54233</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>741.650000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-177388</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>66</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>28/02/2025</DATE>
+    <NO>93843</NO>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>169.760000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-177557.76</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>67</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>28/02/2025</DATE>
+    <NO>93843</NO>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1414.700000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-178972.46</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>68</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>28/02/2025</DATE>
+    <NO>93843</NO>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.460000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-178972</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>47</SRNO>
+    <TYPE>JE</TYPE>
+    <DATE>01/03/2025</DATE>
+    <NO>35366</NO>
+    <DESCRIPTION>HDFC BANK LIMITED (A/C 57500000828311)</DESCRIPTION>
+    <PARTICULARS />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>57797.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-121175</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>1</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>19/03/2025</DATE>
+    <NO>190287</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>1</INVOICENO.>
+    <INVOICEDATE>19/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1077.470000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-122252.47</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>2</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>19/03/2025</DATE>
+    <NO>190287</NO>
+    <TC />
+    <DESCRIPTION>Goods Received Not Invoiced</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>1</INVOICENO.>
+    <INVOICEDATE>19/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>8978.900000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-131231.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>3</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>19/03/2025</DATE>
+    <NO>190288</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>2</INVOICENO.>
+    <INVOICEDATE>19/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1260000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-1391231.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>4</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>19/03/2025</DATE>
+    <NO>190288</NO>
+    <TC />
+    <DESCRIPTION>PRINTING &amp; DYEING CHARGES</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>2</INVOICENO.>
+    <INVOICEDATE>19/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>7000000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-8391231.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>5</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>19/03/2025</DATE>
+    <NO>190288</NO>
+    <TC />
+    <DESCRIPTION>T.D.S. (JOB)</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>2</INVOICENO.>
+    <INVOICEDATE>19/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>14000.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-8377231.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>29</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>19/03/2025</DATE>
+    <NO>480238</NO>
+    <TC />
+    <DESCRIPTION>T.D.S. (JOB)</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>228</INVOICENO.>
+    <INVOICEDATE>19/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>1000.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-8376231.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>30</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>19/03/2025</DATE>
+    <NO>480238</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>228</INVOICENO.>
+    <INVOICEDATE>19/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>2500.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-8378731.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>31</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>19/03/2025</DATE>
+    <NO>480238</NO>
+    <TC />
+    <DESCRIPTION>PRINTING &amp; STATIONERY</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>228</INVOICENO.>
+    <INVOICEDATE>19/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>50000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-8428731.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>6</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>25/03/2025</DATE>
+    <NO>199069</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>6</INVOICENO.>
+    <INVOICEDATE>25/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1314000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-9742731.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>7</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>25/03/2025</DATE>
+    <NO>199069</NO>
+    <TC />
+    <DESCRIPTION>PRINTING &amp; DYEING CHARGES</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>6</INVOICENO.>
+    <INVOICEDATE>25/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>7300000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-17042731.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>8</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>25/03/2025</DATE>
+    <NO>199070</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>7</INVOICENO.>
+    <INVOICEDATE>25/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>36000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-17078731.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>9</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>25/03/2025</DATE>
+    <NO>199070</NO>
+    <TC />
+    <DESCRIPTION>PRINTING &amp; DYEING CHARGES</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>7</INVOICENO.>
+    <INVOICEDATE>25/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>200000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-17278731.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>10</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>25/03/2025</DATE>
+    <NO>199071</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>8</INVOICENO.>
+    <INVOICEDATE>25/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1800.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-17280531.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>11</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>25/03/2025</DATE>
+    <NO>199071</NO>
+    <TC />
+    <DESCRIPTION>LEAVE ENCASHMENT</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>8</INVOICENO.>
+    <INVOICEDATE>25/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>10000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-17290531.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>12</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>25/03/2025</DATE>
+    <NO>199071</NO>
+    <TC />
+    <DESCRIPTION>T.D.S. (JOB)</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>8</INVOICENO.>
+    <INVOICEDATE>25/03/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>200.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-17290331.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>13</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>07/04/2025</DATE>
+    <NO>297612</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>14</INVOICENO.>
+    <INVOICEDATE>07/04/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1314000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-18604331.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>14</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>07/04/2025</DATE>
+    <NO>297612</NO>
+    <TC />
+    <DESCRIPTION>PRINTING &amp; DYEING CHARGES</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>14</INVOICENO.>
+    <INVOICEDATE>07/04/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>7300000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-25904331.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>15</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>07/04/2025</DATE>
+    <NO>297612</NO>
+    <TC />
+    <DESCRIPTION>T.D.S. (JOB)</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>14</INVOICENO.>
+    <INVOICEDATE>07/04/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>365000.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-25539331.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>16</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>07/04/2025</DATE>
+    <NO>297613</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>15</INVOICENO.>
+    <INVOICEDATE>07/04/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>36000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-25575331.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>17</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>07/04/2025</DATE>
+    <NO>297613</NO>
+    <TC />
+    <DESCRIPTION>PRINTING &amp; DYEING CHARGES</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>15</INVOICENO.>
+    <INVOICEDATE>07/04/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>200000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-25775331.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>18</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>07/04/2025</DATE>
+    <NO>297613</NO>
+    <TC />
+    <DESCRIPTION>T.D.S. (JOB)</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>15</INVOICENO.>
+    <INVOICEDATE>07/04/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>10000.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-25765331.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>19</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>07/04/2025</DATE>
+    <NO>297614</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>16</INVOICENO.>
+    <INVOICEDATE>07/04/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1314000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-27079331.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>20</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>07/04/2025</DATE>
+    <NO>297614</NO>
+    <TC />
+    <DESCRIPTION>PRINTING &amp; DYEING CHARGES</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>16</INVOICENO.>
+    <INVOICEDATE>07/04/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>7300000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-34379331.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>21</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>07/04/2025</DATE>
+    <NO>297615</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>17</INVOICENO.>
+    <INVOICEDATE>07/04/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>36000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-34415331.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>22</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>07/04/2025</DATE>
+    <NO>297615</NO>
+    <TC />
+    <DESCRIPTION>PRINTING &amp; DYEING CHARGES</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>17</INVOICENO.>
+    <INVOICEDATE>07/04/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>200000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-34615331.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>23</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>07/04/2025</DATE>
+    <NO>297615</NO>
+    <TC />
+    <DESCRIPTION>T.D.S. (JOB)</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>17</INVOICENO.>
+    <INVOICEDATE>07/04/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>10000.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-34605331.37</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>37</SRNO>
+    <TYPE>OUTGOING</TYPE>
+    <DATE>22/04/2025</DATE>
+    <NO>336291</NO>
+    <TC />
+    <DESCRIPTION>HDFC BANK LIMITED (A/C 50200066119975)</DESCRIPTION>
+    <PARTICULARS>Outgoing Payments - V000000574</PARTICULARS>
+    <INVOICENO.>9</INVOICENO.>
+    <INVOICEDATE>22/04/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>213433</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE>22/04/2025</CHEQUE_x0020_DATE>
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>34432656.370000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-172675</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/04/2024</FromDate>
+    <ToDate>30/01/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>24</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>03/06/2025</DATE>
+    <NO>435004</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>97</INVOICENO.>
+    <INVOICEDATE>03/06/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1314000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-1486675</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>25</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>03/06/2025</DATE>
+    <NO>435004</NO>
+    <TC />
+    <DESCRIPTION>PRINTING &amp; DYEING CHARGES</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>97</INVOICENO.>
+    <INVOICEDATE>03/06/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>7300000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-8786675</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>26</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>03/06/2025</DATE>
+    <NO>435012</NO>
+    <TC />
+    <DESCRIPTION>T.D.S. (JOB)</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>98</INVOICENO.>
+    <INVOICEDATE>03/06/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>10000.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-8776675</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>27</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>03/06/2025</DATE>
+    <NO>435012</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>98</INVOICENO.>
+    <INVOICEDATE>03/06/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>36000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-8812675</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>28</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>03/06/2025</DATE>
+    <NO>435012</NO>
+    <TC />
+    <DESCRIPTION>PRINTING &amp; DYEING CHARGES</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>98</INVOICENO.>
+    <INVOICEDATE>03/06/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>200000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-9012675</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>32</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>10/07/2025</DATE>
+    <NO>487187</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>245</INVOICENO.>
+    <INVOICEDATE>10/07/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>1314000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-10326675</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>33</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>10/07/2025</DATE>
+    <NO>487187</NO>
+    <TC />
+    <DESCRIPTION>PRINTING &amp; DYEING CHARGES</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>245</INVOICENO.>
+    <INVOICEDATE>10/07/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>7300000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-17626675</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>34</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>10/07/2025</DATE>
+    <NO>487188</NO>
+    <TC />
+    <DESCRIPTION>T.D.S. (JOB)</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>246</INVOICENO.>
+    <INVOICEDATE>10/07/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>10000.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>0.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-17616675</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>35</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>10/07/2025</DATE>
+    <NO>487188</NO>
+    <TC />
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>246</INVOICENO.>
+    <INVOICEDATE>10/07/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>36000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-17652675</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table>
+    <SRNO>36</SRNO>
+    <TYPE>APINVOICE</TYPE>
+    <DATE>10/07/2025</DATE>
+    <NO>487188</NO>
+    <TC />
+    <DESCRIPTION>PRINTING &amp; DYEING CHARGES</DESCRIPTION>
+    <PARTICULARS>A/P Invoices - V000000574</PARTICULARS>
+    <INVOICENO.>246</INVOICENO.>
+    <INVOICEDATE>10/07/2025</INVOICEDATE>
+    <CHEQUE_x0020_NO>0</CHEQUE_x0020_NO>
+    <CHEQUE_x0020_DATE />
+    <DEBIT_x0020_AMOUNT_x0020_RS.P.>0.000000</DEBIT_x0020_AMOUNT_x0020_RS.P.>
+    <CREDIT_x0020_AMOUNT_x0020_RS.P.>200000.000000</CREDIT_x0020_AMOUNT_x0020_RS.P.>
+    <RUNNINGTOTAL>-17852675</RUNNINGTOTAL>
+    <Opening_x0020_Bal>-107069.000000</Opening_x0020_Bal>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table>
+  <Table1>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <SUMMARYDEBIT>0.000000</SUMMARYDEBIT>
+    <SUMMARYCREDIT>8015377.470000</SUMMARYCREDIT>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table1>
+  <Table1>
+    <DESCRIPTION>Goods Received Not Invoiced</DESCRIPTION>
+    <SUMMARYDEBIT>0.000000</SUMMARYDEBIT>
+    <SUMMARYCREDIT>8978.900000</SUMMARYCREDIT>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table1>
+  <Table1>
+    <DESCRIPTION>PRINTING &amp; DYEING CHARGES</DESCRIPTION>
+    <SUMMARYDEBIT>0.000000</SUMMARYDEBIT>
+    <SUMMARYCREDIT>44500000.000000</SUMMARYCREDIT>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table1>
+  <Table1>
+    <DESCRIPTION>T.D.S. (JOB)</DESCRIPTION>
+    <SUMMARYDEBIT>420200.000000</SUMMARYDEBIT>
+    <SUMMARYCREDIT>0.000000</SUMMARYCREDIT>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table1>
+  <Table1>
+    <DESCRIPTION>LEAVE ENCASHMENT</DESCRIPTION>
+    <SUMMARYDEBIT>0.000000</SUMMARYDEBIT>
+    <SUMMARYCREDIT>10000.000000</SUMMARYCREDIT>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table1>
+  <Table1>
+    <DESCRIPTION>PRINTING &amp; STATIONERY</DESCRIPTION>
+    <SUMMARYDEBIT>0.000000</SUMMARYDEBIT>
+    <SUMMARYCREDIT>50000.000000</SUMMARYCREDIT>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table1>
+  <Table1>
+    <DESCRIPTION>HDFC BANK LIMITED (A/C 50200066119975)</DESCRIPTION>
+    <SUMMARYDEBIT>34432656.370000</SUMMARYDEBIT>
+    <SUMMARYCREDIT>0.000000</SUMMARYCREDIT>
+    <FromDate>01/04/2024</FromDate>
+    <ToDate>30/01/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street />
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table1>
+  <Table1>
+    <DESCRIPTION>IGST RECEIVABLE</DESCRIPTION>
+    <SUMMARYDEBIT>0.000000</SUMMARYDEBIT>
+    <SUMMARYCREDIT>19175.890000</SUMMARYCREDIT>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table1>
+  <Table1>
+    <DESCRIPTION>SAMPLING EXPENSES</DESCRIPTION>
+    <SUMMARYDEBIT>0.000000</SUMMARYDEBIT>
+    <SUMMARYCREDIT>23786.140000</SUMMARYCREDIT>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table1>
+  <Table1>
+    <DESCRIPTION>ROUND OFF</DESCRIPTION>
+    <SUMMARYDEBIT>4.270000</SUMMARYDEBIT>
+    <SUMMARYCREDIT>1.340000</SUMMARYCREDIT>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table1>
+  <Table1>
+    <DESCRIPTION>STORE CONSUMABLE</DESCRIPTION>
+    <SUMMARYDEBIT>0.000000</SUMMARYDEBIT>
+    <SUMMARYCREDIT>136012.900000</SUMMARYCREDIT>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table1>
+  <Table1>
+    <DESCRIPTION>HDFC BANK LIMITED (A/C 57500000828311)</DESCRIPTION>
+    <SUMMARYDEBIT>164866.000000</SUMMARYDEBIT>
+    <SUMMARYCREDIT>0.000000</SUMMARYCREDIT>
+    <FromDate>01/01/2025</FromDate>
+    <ToDate>17/07/2025</ToDate>
+    <CompnyName>TEST_02_RICHACO EXPORTS PRIVATE LIMITED</CompnyName>
+    <Street>"E-2/16, SECTOR-16, ROHINI,"</Street>
+    <Block>UDYOG VIHAR</Block>
+    <Building>239, PHASE -I</Building>
+    <City>GURUGRAM</City>
+    <CardName>GANESH LABELS (INDIA)</CardName>
+    <VStreet>"E-2/16, SECTOR-16, ROHINI,"</VStreet>
+    <VBlock />
+    <VBuilding />
+    <VCity>NEW DELHI</VCity>
+    <VE_Mail>ganeshlabelsindia@yahoo.co.in</VE_Mail>
+    <VCellular />
+    <VGSTRegnNo>07AAGFG4969A1ZG</VGSTRegnNo>
+    <FirstName>GANESH</FirstName>
+    <Cellolar>92100611</Cellolar>
+    <PANNO>AAGFG4969A</PANNO>
+  </Table1>
+</NewDataSet>
